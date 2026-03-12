@@ -7,4 +7,4 @@ public:
     virtual ~IInputGenerator() {}
 };
 
-#endif
+#endif  
